@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    google_calendar (0.7.1)
+    google_calendar (0.7.2)
       TimezoneParser (>= 0.3, < 1.1)
       addressable (> 2.7.0)
       json (>= 1.8.3)
@@ -15,7 +15,7 @@ GEM
       insensitive_hash
       sqlite3
       tzinfo
-    addressable (2.9.2)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     ansi (1.5.0)
     base64 (0.3.0)
@@ -47,7 +47,7 @@ GEM
     net-http (0.9.1)
       uri (>= 0.11.1)
     prism (1.9.0)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     rake (13.0.1)
     rb-fsevent (0.10.4)
     rbs (4.0.3)
